@@ -31,7 +31,7 @@ The framework is evaluated using the publicly available **KFall dataset**.
 <img src="https://github.com/shahid3167/E-CNN-GRU-Fall-Detection/blob/main/Figures/SystemModel.png" width="900" height="800">
 
 <p align="left">
-System model of the proposed IoT-Enabled GWO-BiLSTM Framework for fall detection and activity monitoring.
+System model of the proposed E-CNN-GRU Framework for fall detection and activity monitoring.
 
 # Wearable Sensor-Based Fall Detection Framework
 
