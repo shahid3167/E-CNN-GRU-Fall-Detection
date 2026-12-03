@@ -175,7 +175,7 @@ The experimental methodology consists of the following stages.
 
 # Architecture of Ensemble CNN-GRU Framework
 <p align="center">
-<img src="https://github.com/shahid3167/E-CNN-GRU-Fall-Detection/blob/main/Figures/SystemModel.png" width="900" height="800">
+<img src="https://github.com/shahid3167/E-CNN-GRU-Fall-Detection/blob/main/Figures/E%E2%80%91CNN%E2%80%91GRU%20Ensemble%20Fall%20Detection%20Flowchart.png" width="900" height="800">
 
 <p align="left">
 System model of the proposed E-CNN-GRU Framework for fall detection and activity monitoring.
