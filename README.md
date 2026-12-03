@@ -28,7 +28,7 @@ The framework is evaluated using the publicly available **KFall dataset**.
 
 # System Model
 <p align="center">
-<img src="https://github.com/shahid3167/R-GWO-BiLSTM-Fall-Detection/blob/main/Results/SystemModel.png" width="900" height="700">
+<img src="https://github.com/shahid3167/E-CNN-GRU-Fall-Detection/blob/main/Figures/SystemModel.png" width="900" height="700">
 
 <p align="left">
 System model of the proposed IoT-Enabled GWO-BiLSTM Framework for fall detection and activity monitoring.
