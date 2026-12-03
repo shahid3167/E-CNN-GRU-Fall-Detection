@@ -26,6 +26,13 @@ The study investigates:
 
 The framework is evaluated using the publicly available **KFall dataset**.
 
+# System Model
+<p align="center">
+<img src="https://github.com/shahid3167/R-GWO-BiLSTM-Fall-Detection/blob/main/Results/SystemModel.png" width="900" height="700">
+
+<p align="left">
+System model of the proposed IoT-Enabled GWO-BiLSTM Framework for fall detection and activity monitoring.
+
 # Wearable Sensor-Based Fall Detection Framework
 
 The proposed framework processes multivariate inertial sensor measurements acquired from wearable sensing devices to identify fall-related movement patterns.
