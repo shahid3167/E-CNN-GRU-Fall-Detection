@@ -173,6 +173,13 @@ The proposed E-CNN-GRU framework combines convolutional feature learning, recurr
 
 The experimental methodology consists of the following stages.
 
+# Architecture of Ensemble CNN-GRU Framework
+<p align="center">
+<img src="https://github.com/shahid3167/E-CNN-GRU-Fall-Detection/blob/main/Figures/SystemModel.png" width="900" height="800">
+
+<p align="left">
+System model of the proposed E-CNN-GRU Framework for fall detection and activity monitoring.
+
 ## 1. Data Preprocessing
 
 Multivariate inertial sensor recordings from the KFall dataset are processed to prepare input sequences for model development and evaluation.
