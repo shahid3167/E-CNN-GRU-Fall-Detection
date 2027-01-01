@@ -5,7 +5,7 @@ An ensemble CNN-GRU framework for accurate and computationally efficient fall de
 
 # Overview
 
-The proposed **Ensemble Convolutional Neural Network and Gated Recurrent Unit (E-CNN-GRU)** framework integrates three architecturally diverse CNN-GRU models to distinguish fall-related movements from activities of daily living (ADLs).
+The proposed **Resource-Aware Ensemble CNN-GRU for Reliable Fall Detection in Edge-Enabled IoT Environments** framework integrates three architecturally diverse CNN-GRU models to distinguish fall-related movements from activities of daily living (ADLs).
 
 The framework incorporates CNN-based hierarchical spatial feature extraction, GRU-based temporal dependency modelling, and probability-level ensemble fusion to improve fall detection performance and prediction reliability.
 
