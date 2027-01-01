@@ -1,5 +1,5 @@
 
-# E-CNN-GRU: Ensemble Convolutional Neural Network and Gated Recurrent Unit Framework for Fall Detection
+# Resource-Aware Ensemble CNN-GRU for Reliable Fall Detection in Edge-Enabled IoT Environments
 
 An ensemble CNN-GRU framework for accurate and computationally efficient fall detection in elderly people and individuals with disabilities, exploiting complementary spatial feature representations and temporal dependencies in wearable inertial sensor measurements.
 
